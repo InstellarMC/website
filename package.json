@@ -23,9 +23,9 @@
         "@types/react-dom": "^19.2.2"
       },
       "css": {
-        "@tailwindcss/postcss": "~4.1.14",
-        "@tailwindcss/vite": "~4.1.14",
-        "tailwindcss": "~4.1.14",
+        "@tailwindcss/postcss": "~4.3.0",
+        "@tailwindcss/vite": "~4.3.0",
+        "tailwindcss": "~4.3.0",
         "postcss": "8.5.6"
       }
     }
